@@ -20,8 +20,8 @@ _Data through 2026-11 (UTC; the current month is partial). Machine-readable: [`d
 | Pull requests opened | 530 | 1,787 |
 | Pull requests merged | 511 | 1,583 |
 | Pull requests closed unmerged | 58 | 158 |
-| Issues opened | 287 | 1,212 |
-| Issues closed | 343 | 966 |
+| Issues opened | 289 | 1,214 |
+| Issues closed | 345 | 968 |
 | Pull request reviews | 264 | 860 |
 | Commits | 912 | 14,476 |
 <!-- stats:end -->
