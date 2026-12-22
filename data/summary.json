@@ -1,24 +1,24 @@
 {
   "as_of_month": "2026-12",
   "all_time": {
-    "issue_comments": 9596,
-    "prs_opened": 1944,
-    "prs_merged": 1727,
+    "issue_comments": 9619,
+    "prs_opened": 1955,
+    "prs_merged": 1738,
     "prs_closed": 178,
     "issues_opened": 1299,
     "issues_closed": 1018,
-    "reviews": 862,
-    "commits": 14738
+    "reviews": 861,
+    "commits": 14749
   },
   "last_12_months": {
-    "issue_comments": 3972,
-    "prs_opened": 668,
-    "prs_merged": 636,
+    "issue_comments": 3995,
+    "prs_opened": 679,
+    "prs_merged": 647,
     "prs_closed": 76,
     "issues_opened": 358,
     "issues_closed": 364,
-    "reviews": 233,
-    "commits": 1096
+    "reviews": 232,
+    "commits": 1107
   },
   "last_month_complete": {
     "issue_comments": 359,
