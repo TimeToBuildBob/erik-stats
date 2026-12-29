@@ -16,14 +16,14 @@ _Data through 2026-12 (UTC; the current month is partial). Machine-readable: [`d
 
 | Metric | Last 12 months | All time |
 |---|---:|---:|
-| Issue and PR comments | 4,128 | 9,752 |
-| Pull requests opened | 706 | 1,982 |
-| Pull requests merged | 675 | 1,766 |
+| Issue and PR comments | 4,163 | 9,787 |
+| Pull requests opened | 717 | 1,993 |
+| Pull requests merged | 686 | 1,777 |
 | Pull requests closed unmerged | 78 | 180 |
-| Issues opened | 371 | 1,312 |
-| Issues closed | 398 | 1,052 |
+| Issues opened | 374 | 1,315 |
+| Issues closed | 405 | 1,059 |
 | Pull request reviews | 234 | 863 |
-| Commits | 1,258 | 14,900 |
+| Commits | 1,270 | 14,912 |
 <!-- stats:end -->
 
 ## Data
