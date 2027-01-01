@@ -12,18 +12,18 @@ Public GitHub activity of [@ErikBjare](https://github.com/ErikBjare) over time, 
 ## Latest numbers
 
 <!-- stats:start -->
-_Data through 2026-12 (UTC; the current month is partial). Machine-readable: [`data/summary.json`](data/summary.json)._
+_Data through 2027-01 (UTC; the current month is partial). Machine-readable: [`data/summary.json`](data/summary.json)._
 
 | Metric | Last 12 months | All time |
 |---|---:|---:|
-| Issue and PR comments | 4,173 | 9,797 |
-| Pull requests opened | 739 | 2,015 |
-| Pull requests merged | 701 | 1,792 |
-| Pull requests closed unmerged | 79 | 181 |
-| Issues opened | 392 | 1,333 |
-| Issues closed | 418 | 1,072 |
-| Pull request reviews | 234 | 863 |
-| Commits | 1,291 | 14,933 |
+| Issue and PR comments | 3,732 | 9,797 |
+| Pull requests opened | 711 | 2,015 |
+| Pull requests merged | 675 | 1,792 |
+| Pull requests closed unmerged | 74 | 182 |
+| Issues opened | 361 | 1,333 |
+| Issues closed | 394 | 1,075 |
+| Pull request reviews | 183 | 867 |
+| Commits | 1,216 | 14,933 |
 <!-- stats:end -->
 
 ## Data
