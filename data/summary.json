@@ -1,24 +1,24 @@
 {
   "as_of_month": "2027-01",
   "all_time": {
-    "issue_comments": 9797,
-    "prs_opened": 2015,
-    "prs_merged": 1792,
-    "prs_closed": 182,
-    "issues_opened": 1333,
-    "issues_closed": 1075,
+    "issue_comments": 9801,
+    "prs_opened": 2036,
+    "prs_merged": 1807,
+    "prs_closed": 183,
+    "issues_opened": 1335,
+    "issues_closed": 1078,
     "reviews": 867,
-    "commits": 14933
+    "commits": 14951
   },
   "last_12_months": {
-    "issue_comments": 3732,
-    "prs_opened": 711,
-    "prs_merged": 675,
-    "prs_closed": 74,
-    "issues_opened": 361,
-    "issues_closed": 394,
+    "issue_comments": 3736,
+    "prs_opened": 732,
+    "prs_merged": 690,
+    "prs_closed": 75,
+    "issues_opened": 363,
+    "issues_closed": 397,
     "reviews": 183,
-    "commits": 1216
+    "commits": 1234
   },
   "last_month_complete": {
     "issue_comments": 789,
@@ -26,7 +26,7 @@
     "prs_merged": 209,
     "prs_closed": 24,
     "issues_opened": 119,
-    "issues_closed": 106,
+    "issues_closed": 105,
     "reviews": 3,
     "commits": 414
   }
